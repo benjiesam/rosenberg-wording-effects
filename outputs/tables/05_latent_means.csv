@@ -1,0 +1,5 @@
+"grouping","comparison","factor","mean_diff_sd_units","se","second_group_sd"
+"gender_grp","female minus male","G",-0.237946666069125,0.0101439489438815,0.967194184006184
+"gender_grp","female minus male","NegM",-0.0279036293829181,0.0124679972160244,0.98942287680687
+"age_grp","25 and over minus under 25","G",0.352420074220035,0.0100889734232314,0.943675394353192
+"age_grp","25 and over minus under 25","NegM",0.253372776570489,0.0126428503816861,1.01887155985679

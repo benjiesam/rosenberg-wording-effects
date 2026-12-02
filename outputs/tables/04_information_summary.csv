@@ -1,0 +1,9 @@
+"quantity","value"
+"Peak test information",14.4046557190054
+"Theta at peak",0.12
+"Lowest theta with conditional reliability >= .80",-2.47
+"Highest theta with conditional reliability >= .80",2.08
+"Share of respondents (EBM scores) inside that range",0.968182013492029
+"Share of respondents above that range",0.0259957891118463
+"Share at the ceiling (most positive answer on all ten items)",0.0259957891118463
+"Share at the floor (most negative answer on all ten items)",0.00582219739612426
