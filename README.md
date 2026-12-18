@@ -109,3 +109,7 @@ Wu, H., & Estabrook, R. (2016). Identification of confirmatory factor analysis m
 ## Licence
 
 Code: MIT (see `LICENSE`). Data: Open Database License (ODbL 1.0), from Open Psychometrics via Kaggle; the raw files in `data/raw/` are redistributed unchanged under that licence.
+
+## AI use
+
+I used AI coding tools (Claude, by Anthropic) to write much of the R code and this README, and I checked each result against the data myself.
